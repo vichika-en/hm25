@@ -138,6 +138,11 @@
 
         let autoID = 1
 
+        function editProduct(index) {
+            const product = products[index]
+            console.log("Product:", product)
+        }
+
         productForm.addEventListener("submit", function (e) {
             e.preventDefault()
 
